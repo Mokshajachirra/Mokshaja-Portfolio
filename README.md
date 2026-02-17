@@ -49,11 +49,6 @@ week1-portfolio/
 
 ---
 
-## 📸 Screenshots
-(Add screenshots after completing the project)
-
----
-
 ## 👩‍💻 Author
 Mokshaja Chirra  
 Aspiring Full Stack Developer
